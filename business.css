@@ -1,0 +1,358 @@
+*{
+    box-sizing: border-box;
+
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.page_header{
+    background-image: url("./images/mybackypics.jpg");
+    padding: 1rem 2rem 8rem 2rem;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 5rem;
+    width: 100%;
+}
+
+.navbar .left{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar .right{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar .slogan{
+    width: 5rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar .logo{
+    height: 5rem;
+}
+
+.navbar p.help{
+    font-weight: bolder;
+    color: azure;
+    border-left: 5px solid red;
+}
+
+.navbar .btn{
+    font-family: "roboto", sans-serif;
+    font-weight: bold;
+    color: beige;
+    background-color: rgba(0, 150, 0, 0.4);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px dotted black;
+}
+
+.navbar .btn:hover{
+    background-color: lightpink;
+}
+
+.page_header .hero-container{
+   flex: 1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    height: 7rem;
+    width: 100%;
+}
+
+.hero-container .right_slogan .title{
+    font-family: 'roboto', sans-serif;
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.hero-container .left_slogan .discount{
+    font-family: "roboto", sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: hotpink;
+    animation: blinkcolor 1.5s infinite;
+}
+
+@keyframes blinkcolor {
+    0%  {color: red; opacity: 1;}
+    25%  {color: yellow; opacity: 0.8;}
+    50%  {color: green; opacity: 1;}
+    75%  {color: blue; opacity: 0.8;}
+    100%  {color: red; opacity: 1;}
+    
+}
+
+.btn_grr{
+  font-family: "roboto", sans-serif;
+    font-weight: bold;
+    color: beige;
+    background-color: rgba(35, 65, 90, 0.4);
+    padding: 20px 30px;
+    border-radius: 7px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px dotted burlywood;  
+    
+}
+
+.btn_grr:hover{
+    background-color: blueviolet;
+}
+
+main{
+    overflow-x: hidden;
+    background: linear-gradient(120deg, #f6f9fc, #dbeafe);
+    color: black;
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.05);
+}
+
+.section-header-container{
+    text-align: center;
+    padding: 3rem;
+    font-family: 'roboto', sans-serif;
+    font-size: 4rem;
+    margin: 0;
+}
+
+
+.stock-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 2rem;
+    gap: 2rem;
+    margin: 0;
+  background: linear-gradient(135deg, #ff512f, #f09819, #ffdd00);
+  color: black;
+  padding: 10px 25px;
+  font-weight: bold;
+  border-radius: 8px;
+  background-blend-mode: multiply;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  border: 4px inset gray;
+}
+
+.section-subtitle-sub{
+    display: inline;
+    padding: 0px 4px;
+    border-right: 10px solid hotpink;
+}
+
+
+.stock-container .stock-image{
+    width: 50%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.price{
+    font-size: 2rem;
+    color: dimgray;
+
+}
+
+.phone-spec{
+    border-bottom: 3px dashed gray;
+    font-size: 1.1rem;
+}
+
+
+.order-form{
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 40%;
+    margin: 0 auto;
+    display: block;
+    flex-direction: column;
+}
+
+.order_devices{
+    border-left: 5px inset blue ;
+    border-right: 5px inset red ;
+    display: inline-block;
+    flex-direction: column;
+}
+
+form label{
+    font-size: 1.2rem;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+}
+
+form option{
+    color: beige;
+    background-color: rgba(35, 65, 90, 0.4); 
+}
+
+form select{
+    font-family: "roboto", sans-serif;
+    font-weight: bold;
+    color: beige;
+    background-color: rgba(35, 65, 90, 0.4);
+    border-radius: 7px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px dotted blanchedalmond; 
+}
+
+form select:hover{
+    background-color: lightskyblue;
+}
+
+form input{
+    font-family: "roboto", sans-serif;
+    font-weight: bold;
+    color: beige;
+    background-color: rgba(35, 65, 90, 0.4);
+    padding: 10px;
+    border-radius: 7px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px inset darkgrey;  
+}
+
+form input:hover{
+    background-color: aquamarine;
+}
+
+form button{
+    font-family: "roboto", sans-serif;
+    font-weight: bold;
+    color: beige;
+    background-color: rgba(100, 15, 0, 0.4);
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: 2px solid black;  
+}
+
+form button:hover{
+    background-color: lightsalmon;
+}
+
+.service-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    font-family: 'roboto', sans-serif;
+    font-size: 3rem;
+    font-weight: bold;
+    flex: 1;
+    margin: 0;
+}
+
+.BUY{
+    background-color: #4ade80;
+}
+ 
+.sell{
+    background-color: #fb923c;
+}
+
+.swap{
+    background-color: #0ea5e9;
+}
+
+#cart{
+    color: lightslategray;
+}
+
+#money{
+    color: lightgreen;
+}
+
+#rotate{
+    color: crimson;
+}
+
+.first-contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: 'roboto', sans-serif;
+    font-size: 1rem;
+    font-weight: normal;
+    margin-bottom: 30px;
+    flex: 1;
+}
+
+.done{
+    font-family: 'roboto', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.second-contact{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    font-size: large;
+    padding: 0 10px;
+    margin-bottom: 1rem;
+}
+    
+/* media queries */
+@media (max-width: 768px) {
+    .page_header .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem;
+        height: auto;
+    }
+
+    .hero-container .right_slogan .title{
+        font-size: 1.5rem;
+    }
+
+    .hero-container .left_slogan .discount{
+        font-size: 1rem;
+    }
+}
