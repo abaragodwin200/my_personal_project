@@ -174,8 +174,8 @@ main{
 
 
 .stock-container .stock-image{
-    width: 50%;
-    height: 600px;
+    width: 45%;
+    height: auto;
     object-fit: cover;
     border-radius: 10px;
 }
@@ -197,18 +197,19 @@ main{
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
     width: 40%;
     margin: 0 auto;
-    display: block;
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
 }
 
 .order_devices{
     border-left: 5px inset blue ;
-    border-right: 5px inset red ;
-    display: inline-block;
+    /* border-right: 5px inset red ; */
+    display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
 }
 
 form label{
@@ -355,4 +356,64 @@ form button:hover{
     .hero-container .left_slogan .discount{
         font-size: 1rem;
     }
+.stock-container .stock-image{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+.service-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    font-size: 1.5rem;
+}
+
+.first-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    padding: 1rem;
+
+}
+
+.second-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+.first-contact .done{
+    font-size: 0.5rem;
+}
+
+.first-contact .middle{
+    font-size: 0.5rem;
+}
+
+.first-contact .right{
+    font-size: 0.5rem;
+}
+.second-contact .copyright-info{
+    font-size: 0.5rem;
+}
+.second-contact .socials{
+    font-size: 0.5rem;
+}
+.subscribe-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.subscribe-form input{
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+.subscribe-form button{
+    width: 100%;
+}
 }
